@@ -1,107 +1,60 @@
-# Hi there 👋, I'm **Sajid**
-
-### Software Developer | Backend & Distributed Systems Enthusiast
-
-I’m a backend-focused Full Stack Software Developer specializing in ***.NET Core*** and ***Node.js***, with a strong passion for designing **observable**, **resilient**, **scalable** and **production-grade** systems.
-
-<img src="/code.gif" width="350" align="right"/>
-
-My work typically involves:
-
-- **Modular Monoliths & Cloud-Native Distributed Systems**
-- **Clean Architecture & Vertical Slice Architecture**
-- **Domain-Driven Design (DDD)**
-- **CQRS & Event-Driven patterns**
-- **Distributed Tracing with Opentelemetry**
-- 💬 Ask me anything about **.NET Core, NestJS and backend architecture**
-- 👯 Open to collaborating on **.NET Core & Node.js projects**
-
-I enjoy solving complex technical problems and applying architectural best practices with confidence.
-
-### 🌐 Connect With Me
-
-<p align="left">
-  <a href="mailto:sbicoredev@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail"/>
-  </a>
-  <a href="https://linkedin.com/in/sbicoredev">
-    <img src="https://skillicons.dev/icons?i=linkedin"/>
-  </a>
-  <a href="https://x.com/sbicoredev">
-    <img src="https://skillicons.dev/icons?i=twitter"/>
-  </a>
-  <a href="https://github.com/sbicoredev">
-    <img src="https://skillicons.dev/icons?i=github"/>
-  </a>
-</p>
-
-### 🔐 PGP Key
-
-<p>
-  <a href="https://github.com/sbicoredev.gpg">
-    <img src="https://img.shields.io/badge/PGP-0xA456C1F9B9218446-313131?style=for-the-badge&logo=Keeweb"/>
-  </a>
-</p>
-
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
-</p>
-
-### Frameworks & Libraries
-
-<p>
-  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-</p>
-
-### Databases
-
-<p>
-  <img src="https://img.shields.io/badge/Postgres-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-</p>
-
-### DevOps & Infrastructure
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>  
-  <img src="https://img.shields.io/badge/CI%2FCD-000000?style=for-the-badge&logo=githubactions&logoColor=white"/>
-</p>
-
-## 📊 GitHub Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"/>
+  <img src="./assets/banner-light.svg" width="100%" alt="Sajid, backend and distributed systems. A request flows through an API, a modular monolith, an outbox, a broker, consumers and a read model, traced with OpenTelemetry."/>
+</picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sbicoredev&layout=compact&langs_count=6&theme=tokyonight"/>
+  <a href="mailto:sbicoredev@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/sbicoredev">LinkedIn</a> ·
+  <a href="https://x.com/sbicoredev">X</a> ·
+  <a href="https://github.com/sbicoredev.gpg">PGP <code>0xA456C1F9B9218446</code></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sbicoredev&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight"/>
-</p>
+## About
+
+I'm a backend-focused full-stack developer working with **.NET Core** and **Node.js**. I design systems that stay **observable**, **resilient** and **scalable** in production, and I add architectural complexity only where it earns its place.
+
+## How I design
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.svg"/>
+  <img src="./assets/design-light.svg" width="100%" alt="Requirements, then boundaries, data, failure and operations."/>
+</picture>
+
+My default is a **modular monolith** with clear module contracts. A module becomes its own service when scaling, deployment or team ownership calls for it.
+
+## Trade-offs I work with
+
+| Problem | Approach | What it costs |
+| :--- | :--- | :--- |
+| Writing to the database and broker can half-fail | Transactional outbox | Relay lag, at-least-once delivery |
+| Messages arrive more than once | Idempotent consumers | Deduplication storage |
+| Reads and writes need different shapes | CQRS with read models | Eventual consistency |
+| A dependency is slow or down | Timeouts, backoff with jitter, circuit breaker | Careful tuning |
+| Modules drift into each other | DDD boundaries, vertical slices | Ongoing discipline |
+| A request crosses async hops | OpenTelemetry context propagation | Telemetry volume and sampling |
+
+## Stack
+
+| | |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cs,ts,js,py" height="40" alt="C#, TypeScript, JavaScript, Python"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs" height="40" alt=".NET, Node.js, NestJS"/> |
+| **Messaging** | <img src="https://skillicons.dev/icons?i=kafka,rabbitmq" height="40" alt="Kafka, RabbitMQ"/> |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,dynamodb,supabase" height="40" alt="PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, Supabase"/> |
+| **Operations** | <img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions,prometheus,grafana" height="40" alt="AWS, Docker, Linux, GitHub Actions, Prometheus, Grafana"/> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="40" alt="React, Next.js, Tailwind"/> |
+
+## Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sbicoredev&theme=tokyonight"/>
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
+  <img height="165" src="./profile/top-langs.svg" alt="Most used languages"/>
+</p>
+
+---
+
+<p align="center">
+  Ask me about <b>system design, .NET Core and NestJS</b>.<br/>
+  Open to roles, freelance work and open source. <a href="mailto:sbicoredev@gmail.com">Say hello</a>.
 </p>
